@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+
+html,
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+}
+
+.hexType {
+    font-size: 25px;
+}
+
+.controls {
+    cursor: pointer;
+    background-color: #feac32;
+    border: 3px solid #feac32;
+    background-image: linear-gradient(#fecc4c, #ffac33);
+    padding: 15px;
+}
+
+.controls:hover {
+    background-image: linear-gradient(#ffcc4c, #f89808);
+}
